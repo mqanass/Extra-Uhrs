@@ -1,0 +1,48 @@
+SAMPLE TIMESHEET DATA
+
+This is a sample of what the OCR system can extract from timesheets:
+
+Date: 01/15/2024
+Hours Worked: 9.5
+Regular Hours: 8
+Overtime: 1.5
+Notes: Project deadline
+
+Date: 01/16/2024
+Hours Worked: 8
+Regular Hours: 8
+Overtime: 0
+Notes: Regular day
+
+Date: 01/17/2024
+Hours Worked: 10
+Regular Hours: 8
+Overtime: 2
+Notes: Team meeting
+
+Date: 01/18/2024
+Hours Worked: 7.5
+Regular Hours: 7.5
+Overtime: 0
+Notes: Left early
+
+Date: 01/19/2024
+Hours Worked: 9
+Regular Hours: 8
+Overtime: 1
+Notes: Client call
+
+Total Week Hours: 44
+Total Regular: 39.5
+Total Overtime: 4.5
+
+---
+
+The OCR system will automatically:
+1. Extract dates and hours from your timesheets
+2. Calculate regular vs overtime hours
+3. Group entries by month
+4. Generate summaries and insights
+5. Allow manual editing of extracted data
+
+Upload your own timesheet images or PDFs to see the system in action!
